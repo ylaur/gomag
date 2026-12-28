@@ -23,7 +23,6 @@ func main() {
 	dsn := os.Getenv("DB_DSN")
 	if dsn == "" {
 		log.Fatal("lipseste DB_DSN copiaza in .env") 
-		//DB_DSN='magazin_user:Parola_123@tcp(127.0.0.1:3306)/magazin?charset=utf8mb4&parseTime=true&clientFoundRows=true&time_zone=%27%2B00%3A00%27' format
 	}
 
 	// "Duplicate entry" din mysql
