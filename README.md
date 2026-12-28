@@ -1,3 +1,3 @@
-# Magazin-Online
+# gomag
 
-Inca ne gandim asupra ce nume sa ii dam proiectului....
+the name has been chosen!
